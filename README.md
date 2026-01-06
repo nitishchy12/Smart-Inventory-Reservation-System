@@ -156,6 +156,6 @@ GET /api/inventory
 - Prevents revenue loss from overselling
 - Ensures fair checkout experience
 - Handles real-world e-commerce edge cases
-- Demonstrates full-stack development skills
+- Demonstrates Backend development skills
 
 
